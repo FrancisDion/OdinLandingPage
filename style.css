@@ -1,0 +1,189 @@
+/* General */
+
+:root {
+    --Dark: #1F2937;
+    --Light: #F9FAF8;
+    --Gray: #E5E7EB;
+    --Blue: #3882F6;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Roboto;
+}
+
+.container {
+    width: 70%;
+    margin: auto;
+}
+
+button {
+    background-color: var(--Blue);
+    color: var(--Light);
+    padding: 8px 25px;
+    border-radius: 5px;
+    border-style: none;
+    font-weight: 900;
+}
+/* ------------------------------ */
+/* Header Section */
+/* Header-Hero */
+
+.headerHero {
+    background-color: var(--Dark);
+}
+
+header,
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--Light)
+}
+
+/* Header */
+
+header {
+    padding: 15px 0;
+}
+
+header ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    color: var(--Gray);
+}
+
+header h1 {
+    font-size: 24px;
+}
+
+/* Hero */
+
+.hero {
+    padding: 100px;
+}
+
+.hero h2 {
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.hero p {
+    color: var(--Gray);
+    font-size: 18px;
+}
+.hero .image {
+    padding: 95px;
+    color: var(--Light);
+    background-color: gray;
+    border-radius: 10px;
+}
+
+.hero .left {
+    width: 40%;
+}
+
+.hero button {
+    margin: 15px 0;
+}
+/* ---------------------------- */
+/* Content Section */
+/* Section One */
+
+.sectionOne h3 {
+    color: var(--Dark);
+    font-size: 36px;
+    text-align: center;
+    padding: 30px;
+}
+
+.sectionOne .information {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.card {
+    text-align: center;
+    width: 150px;
+    height: 250px;
+}
+
+.square {
+    border: solid 4px var(--Blue);
+    border-radius: 25px;
+    width: 150px;
+    height: 150px;
+    margin: 0 auto;
+    margin-bottom: 10px;
+}
+
+/* Section Two */
+
+.sectionTwo {
+    color: var(--Dark);
+    font-size: 36px;
+    background-color: var(--Gray);
+}
+
+.sectionTwo .container {
+    margin: 0 auto;
+    padding: 100px;
+    width: 40%;
+}
+
+.quote {
+    font-weight: 300;
+    font-style: italic;
+}
+
+.signature {
+    text-align: end;
+    font-weight: 900;
+}
+
+/* Section Three */
+
+.sectionThree {
+    padding: 50px;
+}
+
+.sectionThree .container {
+    width: 50%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 100px;
+    padding: 40px 100px;
+    border-radius: 10px;
+    background-color: var(--Blue);
+}
+
+.sectionThree h3 {
+    color: var(--Light);
+}
+
+.sectionThree p {
+    color: var(--Gray);
+}
+
+.sectionThree button {
+    border: solid 2px var(--Light);
+    border-radius: 5px;
+}
+/* --------------------------------- */
+/* Footer */
+
+footer {
+    background-color: var(--Dark);
+    color: var(--Gray);
+    text-align: center;
+    padding: 30px;
+}

@@ -1,0 +1,187 @@
+:root {
+    --Dark: #1F2937;
+    --Light: #F9FAF8;
+    --Gray: #E5E7EB;
+    --Blue: #3882F6;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    background-color: var(--Dark);
+    color: var(--Light);
+}
+
+header h1 {
+    font-size: 24px;
+}
+
+a {
+    text-decoration: none;
+    color: var(--Light);
+}
+
+ul {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    list-style: none;
+    color: var(--Light);
+}
+
+/* Body */
+
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Roboto, sans-serif;
+}
+
+.body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+button {
+    background-color: var(--Blue);
+    color: var(--Light);
+    border-style: none;
+}
+
+header,
+.main div {
+    padding: 10px 150px;
+}
+
+
+/* Main */
+
+.main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--Dark);
+    color: var(--Light);
+    flex: 1;
+}
+
+.main .right p {
+    height: 200px;
+    background-color: var(--Gray);
+    color: var(--Light);
+}
+
+.main h1 {
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.main p {
+    font-size: 18px;
+    color: var(--Gray);
+}
+
+/* Content */
+
+.content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 4;
+}
+
+/* One */
+
+.contentOne {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--Light);
+    flex: 2;
+}
+
+.contentOne h2 {
+    font-size: 36px;
+    font-weight: 900;
+    color: var(--Dark);
+}
+
+.information {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.information .one,
+.information .two,
+.information .three,
+.information .four {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    width: 150px;
+    text-align: center;
+}
+
+.square {
+    height: 150px;
+    width: 150px;
+    border: solid 3px var(--Blue);
+    border-radius: 10px;
+}
+
+/* Two */
+
+.contentTwo {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--Gray);
+    flex: 1;
+}
+
+.contentTwo .quote {
+    font-size: 36px;
+    color: var(--Dark);
+    font-weight: 300;
+    font-style: italic;
+}
+
+/* Three */
+
+.contentThree {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--Light);
+    flex: 1;
+}
+
+.contentThree div {
+    background-color: var(--Blue);
+    color: var(--Light);
+}
+
+/* Footer */
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--Dark);
+    color: var(--Gray)
+}

@@ -3,6 +3,10 @@ This landing page was made as the final project for the Odin Foundations, flexbo
 
 The goal of this project will be to reproduce a landing page based on a provided design and some measurements.
 
+When I first attemped this project, I finished almost 85% of it but really didn't like the result and my code was not pretty and confusing. So two days later, Ive restarted from scratch and made sure to follow a more organize workflow.
+I've left the old version in a separate folder for those who want to have a look.
+I'm definitely more happy with the second result.
+
 The requirements are:
 -Font: Roboto (you will need to download and install this font if you don’t already have it)
 -Dark background color (header, hero section and footer): #1F2937
